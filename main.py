@@ -76,7 +76,7 @@ if __name__ == "__main__":
     temp_address = sys.argv[4]
     output_video = sys.argv[5]
     # step 1. convert a video into images
-    images_address = convert_videos2images(video_address, output_video_address)
+    images_address = convert_videos2images(video_address, temp_address)
 
     actor_face = face_recognition.load_image_file(actor_images)
     actor_encoding = face_recognition.face_encodings(actor_face)[0]
